@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.ravenmoorlabs.loopkeeper",
+        "sha256_cert_fingerprints": ["AA:35:D7:02:56:04:88:BE:CE:4D:0C:88:4D:EB:06:99:E8:C5:B0:C0:31:1B:B5:F0:8B:DF:92:6E:74:8B:14:06"]
+      }
+    }]
