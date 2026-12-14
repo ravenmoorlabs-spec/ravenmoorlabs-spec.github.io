@@ -1,8 +1,15 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.ravenmoorlabs.loopkeeper",
-        "sha256_cert_fingerprints": ["AA:35:D7:02:56:04:88:BE:CE:4D:0C:88:4D:EB:06:99:E8:C5:B0:C0:31:1B:B5:F0:8B:DF:92:6E:74:8B:14:06"]
-      }
-    }]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ravenmoorlabs.loopkeeper",
+      "sha256_cert_fingerprints": [
+        "65:AE:D3:62:B1:9A:78:43:93:42:CF:0E:C2:8D:DD:9C:45:16:30:54:C9:50:9C:71:B6:1A:9B:E3:DC:D2:41:3B",
+        "AA:35:D7:02:56:04:88:BE:CE:4D:0C:88:4D:EB:06:99:E8:C5:B0:C0:31:1B:B5:F0:8B:DF:92:6E:74:8B:14:06"
+      ]
+    }
+  }
+]
